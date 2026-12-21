@@ -38,7 +38,7 @@
 - [x] The Problem：不确定性、压缩与模型分类损失的联系
 - [x] Information Content：自信息量公式、单位、概率边界和数值例子
 - [x] Entropy：期望、非负性、最大熵分布及完整手算
-- [ ] Cross-Entropy：真实分布与模型分布、one-hot 情形、概率为零与 logits 的区分
+- [x] Cross-Entropy：真实分布与模型分布、one-hot 情形、概率为零与 logits 的区分
 - [ ] KL Divergence：公式推导、非负性、与 CE 的恒等式和非对称例子
 - [ ] Joint / Conditional Entropy：链式法则、独立情形和互信息关系
 - [ ] Mutual Information：从联合分布手算、独立性、非线性关系、特征选择有限样本局限
