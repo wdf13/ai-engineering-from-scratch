@@ -36,7 +36,7 @@
 
 - [x] 上一课回顾：从官方 01/08 Quiz 选两道题，完成非计分知识回顾
 - [ ] The Problem：不确定性、压缩与模型分类损失的联系
-- [ ] Information Content：自信息量公式、单位、概率边界和数值例子
+- [x] Information Content：自信息量公式、单位、概率边界和数值例子
 - [ ] Entropy：期望、非负性、最大熵分布及完整手算
 - [ ] Cross-Entropy：真实分布与模型分布、one-hot 情形、概率为零与 logits 的区分
 - [ ] KL Divergence：公式推导、非负性、与 CE 的恒等式和非对称例子
