@@ -40,7 +40,7 @@
 - [x] Entropy：期望、非负性、最大熵分布及完整手算
 - [x] Cross-Entropy：真实分布与模型分布、one-hot 情形、概率为零与 logits 的区分
 - [x] KL Divergence：公式推导、非负性、与 CE 的恒等式和非对称例子
-- [ ] Joint / Conditional Entropy：链式法则、独立情形和互信息关系
+- [x] Joint / Conditional Entropy：链式法则、独立情形和互信息关系
 - [ ] Mutual Information：从联合分布手算、独立性、非线性关系、特征选择有限样本局限
 - [ ] Label Smoothing：软目标构造、交叉熵分解与正则化影响
 - [ ] Maximum Likelihood：分类 CE=NLL 的公式推导与样本数归一化
